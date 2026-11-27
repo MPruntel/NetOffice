@@ -31,9 +31,8 @@
   </ItemGroup>
 
   <PropertyGroup>
-    <TargetFrameworks>net462;net6.0-windows;net8.0-windows</TargetFrameworks>
+    <TargetFrameworks>net10.0-windows10.0.17763.0</TargetFrameworks>
     <Configuration>Debug</Configuration>
-    <LangVersion>8</LangVersion>
   </PropertyGroup>
 
   <PropertyGroup>
